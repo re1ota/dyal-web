@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Bestellung - Dyal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/bildmarke.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <section id="consent-banner" class="consent" aria-labelledby="consent-title" hidden>
+    <div class="container">
+      <h2 id="consent-title" tabindex="-1">Cookies auf dieser Website</h2>
+      <p>Wir verwenden ein notwendiges Cookie, um deine Auswahl zu speichern. Statistik-Cookies setzen wir nur mit deiner Einwilligung. Details findest du in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+      <div id="consent-settings" hidden>
+        <div class="check">
+          <input id="consent-stats" type="checkbox">
+          <label for="consent-stats">Statistik (Demo - es wird kein Analyse-Tool geladen)</label>
+        </div>
+        <button type="button" class="btn btn--secondary" data-consent="save">Auswahl speichern</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn--secondary" data-consent="all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--secondary" data-consent="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+      </div>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <p class="demo-notice" role="note">Fiktives Studienprojekt von Alessandro Relota (TU Wien, VU Daten- und Informatikrecht) - kein echtes Unternehmen, keine echten Käufe.</p>
+    <div class="container bar">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Dyal - zur Startseite" width="640" height="640"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Bestellung (Demo)</h1>
+    <p id="plan-summary">Gewählter Tarif: <strong data-plan-name>Premium - Monatsabo, 6,99 € pro Monat</strong></p>
+    <p>Dies ist ein fiktiver Demo-Shop. Es werden keine Daten gesendet und nichts bezahlt.</p>
+    <form id="checkout-form" novalidate>
+      <noscript><p>Hinweis: Dieses Formular ist eine Demo und kann ohne JavaScript nicht abgeschickt werden. Es werden ohnehin keine Daten gesendet.</p></noscript>
+      <fieldset>
+        <legend>Rechnungsdaten</legend>
+        <div class="form-field">
+          <label for="name">Vor- und Nachname</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required>
+          <p class="error" id="name-error" hidden></p>
+        </div>
+        <div class="form-field">
+          <label for="email">E-Mail-Adresse</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+          <p class="error" id="email-error" hidden></p>
+        </div>
+        <div class="form-field">
+          <label for="strasse">Straße und Hausnummer</label>
+          <input id="strasse" name="strasse" type="text" autocomplete="street-address" aria-describedby="strasse-error" required>
+          <p class="error" id="strasse-error" hidden></p>
+        </div>
+        <div class="form-field">
+          <label for="plz">Postleitzahl</label>
+          <input id="plz" name="plz" type="text" autocomplete="postal-code" aria-describedby="plz-error" required>
+          <p class="error" id="plz-error" hidden></p>
+        </div>
+        <div class="form-field">
+          <label for="ort">Ort</label>
+          <input id="ort" name="ort" type="text" autocomplete="address-level2" aria-describedby="ort-error" required>
+          <p class="error" id="ort-error" hidden></p>
+        </div>
+      </fieldset>
+      <fieldset data-paid-only>
+        <legend>Zahlungsart (Demo, keine echten Zahlungsdaten)</legend>
+        <div class="check"><input id="pay-card" name="zahlungsart" type="radio" aria-describedby="zahlungsart-error" value="kreditkarte" required><label for="pay-card">Kreditkarte (Demo)</label></div>
+        <div class="check"><input id="pay-paypal" name="zahlungsart" type="radio" aria-describedby="zahlungsart-error" value="paypal"><label for="pay-paypal">PayPal (Demo)</label></div>
+        <div class="check"><input id="pay-sepa" name="zahlungsart" type="radio" aria-describedby="zahlungsart-error" value="sepa"><label for="pay-sepa">SEPA-Lastschrift (Demo)</label></div>
+        <p class="error" id="zahlungsart-error" hidden></p>
+      </fieldset>
+      <fieldset>
+        <legend>Zustimmungen</legend>
+        <div class="form-field">
+          <div class="check">
+            <input id="agb" name="agb" type="checkbox" aria-describedby="agb-error" required>
+            <label for="agb">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen</a>.</label>
+          </div>
+          <p class="error" id="agb-error" hidden></p>
+        </div>
+        <div class="form-field">
+          <div class="check">
+            <input id="art9" name="art9" type="checkbox" aria-describedby="art9-error" required>
+            <label for="art9">Ich willige ausdrücklich ein, dass Dyal meine Gesundheitsdaten (z. B. Blutzucker, Insulin, Mahlzeiten) zur Bereitstellung der App verarbeitet (Art. 9 Abs. 2 lit. a DSGVO). Ich kann diese Einwilligung jederzeit widerrufen. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
+          </div>
+          <p class="error" id="art9-error" hidden></p>
+        </div>
+        <div class="form-field" data-paid-only>
+          <div class="check">
+            <input id="fagg" name="fagg" type="checkbox" aria-describedby="fagg-error" required>
+            <label for="fagg">Ich verlange, dass Dyal vor Ablauf der Rücktrittsfrist mit der Leistung beginnt, und nehme zur Kenntnis, dass ich dadurch mein Rücktrittsrecht verliere (§ 18 Abs. 1 Z 11 FAGG).</label>
+          </div>
+          <p class="error" id="fagg-error" hidden></p>
+        </div>
+      </fieldset>
+      <section id="vertragsinfo" aria-labelledby="vertragsinfo-title">
+        <h2 id="vertragsinfo-title">Wichtige Informationen vor der Bestellung</h2>
+        <ul>
+          <li data-paid-only><strong>Leistung:</strong> Dyal Premium umfasst alle Rezepte, den Sportplaner, den Meal &amp; Move Planner und den Bericht für deinen Diabetologen, nutzbar auf bis zu 3 Geräten.</li>
+          <li data-paid-only><strong>Preis:</strong> 6,99 € pro Monat im Monatsabo oder 49,99 € pro Jahr im Jahresabo, jeweils inklusive Umsatzsteuer.</li>
+          <li data-paid-only><strong>Testphase:</strong> Die ersten 14 Tage sind gratis. Wenn du nicht vorher kündigst, wird das Abo ab dem 15. Tag kostenpflichtig.</li>
+          <li data-paid-only><strong>Laufzeit und Verlängerung:</strong> Das Abo verlängert sich automatisch um jeweils einen Monat bzw. ein Jahr. Vor Ende der Testphase und vor jeder Verlängerung erinnern wir dich per E-Mail.</li>
+          <li data-paid-only><strong>Kündigung:</strong> Du kannst jederzeit zum Ende der laufenden Abrechnungsperiode kündigen.</li>
+          <li><strong>Dyal Free:</strong> Der Free-Tarif ist kostenlos, hat keine Laufzeit und wird nicht automatisch auf Premium umgestellt.</li>
+        </ul>
+        <p>Es gelten die <a href="lizenz.html">Lizenzbedingungen</a>. Informationen zu deinem Rücktrittsrecht findest du unter <a href="lizenz.html#ruecktritt">Rücktrittsrecht</a>.</p>
+      </section>
+      <button class="btn btn--primary" type="submit" data-submit-label>Zahlungspflichtig bestellen (Demo)</button>
+      <div class="form-status" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="credits.html">Medien &amp; Credits</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><button type="button" data-consent-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Dyal GmbH (fiktiv)</p>
+    </div>
+  </footer>
+  <script type="module" src="js/consent.js"></script>
+  <script type="module" src="js/forms.js"></script>
+</body>
+</html>

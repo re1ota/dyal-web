@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Seite nicht gefunden - Dyal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/bildmarke.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <section id="consent-banner" class="consent" aria-labelledby="consent-title" hidden>
+    <div class="container">
+      <h2 id="consent-title" tabindex="-1">Cookies auf dieser Website</h2>
+      <p>Wir verwenden ein notwendiges Cookie, um deine Auswahl zu speichern. Statistik-Cookies setzen wir nur mit deiner Einwilligung. Details findest du in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+      <div id="consent-settings" hidden>
+        <div class="check">
+          <input id="consent-stats" type="checkbox">
+          <label for="consent-stats">Statistik (Demo - es wird kein Analyse-Tool geladen)</label>
+        </div>
+        <button type="button" class="btn btn--secondary" data-consent="save">Auswahl speichern</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn--secondary" data-consent="all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--secondary" data-consent="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+      </div>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <p class="demo-notice" role="note">Fiktives Studienprojekt von Alessandro Relota (TU Wien, VU Daten- und Informatikrecht) - kein echtes Unternehmen, keine echten Käufe.</p>
+    <div class="container bar">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Dyal - zur Startseite" width="640" height="640"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Seite nicht gefunden</h1>
+    <p>Diese Seite gibt es nicht. <a href="index.html">Zur Startseite</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="credits.html">Medien &amp; Credits</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><button type="button" data-consent-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Dyal GmbH (fiktiv)</p>
+    </div>
+  </footer>
+  <script type="module" src="js/consent.js"></script>
+</body>
+</html>

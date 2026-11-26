@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Impressum - Dyal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/bildmarke.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <section id="consent-banner" class="consent" aria-labelledby="consent-title" hidden>
+    <div class="container">
+      <h2 id="consent-title" tabindex="-1">Cookies auf dieser Website</h2>
+      <p>Wir verwenden ein notwendiges Cookie, um deine Auswahl zu speichern. Statistik-Cookies setzen wir nur mit deiner Einwilligung. Details findest du in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+      <div id="consent-settings" hidden>
+        <div class="check">
+          <input id="consent-stats" type="checkbox">
+          <label for="consent-stats">Statistik (Demo - es wird kein Analyse-Tool geladen)</label>
+        </div>
+        <button type="button" class="btn btn--secondary" data-consent="save">Auswahl speichern</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn--secondary" data-consent="all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--secondary" data-consent="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+      </div>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <p class="demo-notice" role="note">Fiktives Studienprojekt von Alessandro Relota (TU Wien, VU Daten- und Informatikrecht) - kein echtes Unternehmen, keine echten Käufe.</p>
+    <div class="container bar">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Dyal - zur Startseite" width="640" height="640"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Impressum</h1>
+    <p>Angaben gemäß § 5 ECG, § 14 UGB und § 24, § 25 Mediengesetz. Alle Angaben betreffen ein fiktives Unternehmen.</p>
+    <dl id="impressum-daten" class="data">
+      <dt>Medieninhaber und Diensteanbieter</dt><dd>Dyal GmbH</dd>
+      <dt>Geschäftsführer</dt><dd>Alessandro Relota</dd>
+      <dt>Anschrift</dt><dd>Glukosegasse 7, 1040 Wien, Österreich</dd>
+      <dt>Telefon</dt><dd>+43 1 000 00 01</dd>
+      <dt>E-Mail</dt><dd><a href="mailto:office@dyal.example">office@dyal.example</a></dd>
+      <dt>Firmenbuchnummer</dt><dd>FN 000000x</dd>
+      <dt>Firmenbuchgericht</dt><dd>Handelsgericht Wien</dd>
+      <dt>UID-Nummer</dt><dd>ATU00000000</dd>
+      <dt>Unternehmensgegenstand</dt><dd>Entwicklung und Vertrieb von Software (Ernährungs- und Trainingsplanung)</dd>
+      <dt>Mitgliedschaft</dt><dd>Wirtschaftskammer Wien, Fachgruppe Unternehmensberatung, Buchhaltung und Informationstechnologie</dd>
+      <dt>Gewerbe</dt><dd>Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik (freies Gewerbe)</dd>
+      <dt>Anwendbare Rechtsvorschriften</dt><dd>Gewerbeordnung (<a href="https://www.ris.bka.gv.at">www.ris.bka.gv.at</a>)</dd>
+      <dt>Aufsichtsbehörde</dt><dd>Magistratisches Bezirksamt für den 4. Bezirk</dd>
+      <dt>Blattlinie</dt><dd>Information über die Dyal-App, ihre Funktionen, Tarife und Angebote zur Unterstützung von Sportlerinnen und Sportlern mit Typ-1-Diabetes.</dd>
+    </dl>
+    <h2>Online-Streitbeilegung</h2>
+    <p>Die EU-Plattform zur Online-Streitbeilegung (OS-Plattform) wurde am 20. Juli 2025 eingestellt. Wir sind bereit, an einem Streitbeilegungsverfahren vor der <a href="https://www.verbraucherschlichtung.at">Verbraucherschlichtung Austria</a> teilzunehmen.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="credits.html">Medien &amp; Credits</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><button type="button" data-consent-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Dyal GmbH (fiktiv)</p>
+    </div>
+  </footer>
+  <script type="module" src="js/consent.js"></script>
+</body>
+</html>

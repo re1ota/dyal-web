@@ -1,0 +1,8 @@
+doc/
+assets/
+.idea/
+__pycache__/
+.pytest_cache/
+.superpowers/
+notes/
+Exo_2/

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Shop - Dyal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/img/bildmarke.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <section id="consent-banner" class="consent" aria-labelledby="consent-title" hidden>
+    <div class="container">
+      <h2 id="consent-title" tabindex="-1">Cookies auf dieser Website</h2>
+      <p>Wir verwenden ein notwendiges Cookie, um deine Auswahl zu speichern. Statistik-Cookies setzen wir nur mit deiner Einwilligung. Details findest du in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+      <div id="consent-settings" hidden>
+        <div class="check">
+          <input id="consent-stats" type="checkbox">
+          <label for="consent-stats">Statistik (Demo - es wird kein Analyse-Tool geladen)</label>
+        </div>
+        <button type="button" class="btn btn--secondary" data-consent="save">Auswahl speichern</button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn--secondary" data-consent="all">Alle akzeptieren</button>
+        <button type="button" class="btn btn--secondary" data-consent="necessary">Nur notwendige</button>
+        <button type="button" class="btn btn--secondary" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+      </div>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <p class="demo-notice" role="note">Fiktives Studienprojekt von Alessandro Relota (TU Wien, VU Daten- und Informatikrecht) - kein echtes Unternehmen, keine echten Käufe.</p>
+    <div class="container bar">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Dyal - zur Startseite" width="640" height="640"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html" aria-current="page">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Tarife</h1>
+    <p>Mit Dyal Free kannst du kostenlos in die Welt von Dyal eintauchen: Nutze unsere Basisrezepte und unser digitales Logbuch, um deine Ernährung im Blick zu behalten. Dyal Premium bietet dir den vollen Funktionsumfang mit Sportplaner, Meal &amp; Move Planner und uneingeschränktem Zugriff auf alle Rezepte, inklusive einer 14-tägigen kostenlosen Testphase. Hinweis: Dieser Shop ist Teil eines fiktiven Studienprojekts. Es werden keine Abos abgeschlossen und keine Zahlungen abgebucht.</p>
+    <section id="tarife" aria-labelledby="tarife-title">
+      <h2 id="tarife-title">Free und Premium im Vergleich</h2>
+      <div class="table-wrap" role="region" aria-label="Tarifvergleich Dyal Free und Dyal Premium" tabindex="0">
+        <table>
+          <caption>Tarifvergleich Dyal Free und Dyal Premium</caption>
+          <thead><tr><th scope="col">Leistung</th><th scope="col">Dyal Free</th><th scope="col">Dyal Premium</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Preis</th><td>0 €</td><td>6,99 € pro Monat oder 49,99 € pro Jahr (ca. 40 % günstiger)</td></tr>
+            <tr><th scope="row">Testphase</th><td>-</td><td>14 Tage gratis</td></tr>
+            <tr><th scope="row">Rezepte</th><td>30 Basisrezepte mit Kohlenhydrat-Angaben (BE/KE)</td><td>über 300 Rezepte, wöchentlich neue</td></tr>
+            <tr><th scope="row">Logbuch (Mahlzeiten, Insulin, Blutzucker - manuell)</th><td>30 Tage Verlauf</td><td>unbegrenzter Verlauf</td></tr>
+            <tr><th scope="row">Sportplaner</th><td>nein</td><td>ja</td></tr>
+            <tr><th scope="row">Meal &amp; Move Planner</th><td>nein</td><td>ja</td></tr>
+            <tr><th scope="row">Bericht für den Diabetologen (PDF/CSV)</th><td>nein</td><td>ja</td></tr>
+            <tr><th scope="row">Geräte</th><td>1</td><td>bis zu 3 (ein Account)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Dyal berechnet in keinem Tarif Insulindosen. Dein Insulin trägst du selbst nach deinem ärztlichen Schema ein.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Dyal Free</h3>
+          <p>0 €</p>
+          <a class="btn btn--secondary" href="checkout.html?plan=free">Free wählen</a>
+        </article>
+        <article class="card">
+          <h3>Premium - Monatsabo</h3>
+          <p>6,99 € pro Monat, 14 Tage gratis</p>
+          <a class="btn btn--primary" href="checkout.html?plan=monthly">Monatsabo wählen</a>
+        </article>
+        <article class="card">
+          <h3>Premium - Jahresabo</h3>
+          <p>49,99 € pro Jahr, 14 Tage gratis</p>
+          <a class="btn btn--primary" href="checkout.html?plan=yearly">Jahresabo wählen</a>
+        </article>
+      </div>
+      <p>Es gelten die <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="credits.html">Medien &amp; Credits</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><button type="button" data-consent-open>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Dyal GmbH (fiktiv)</p>
+    </div>
+  </footer>
+  <script type="module" src="js/consent.js"></script>
+</body>
+</html>
